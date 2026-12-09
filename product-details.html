@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solar Panel Details | SolarPadi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="product-details-page">
+
+    <header>
+        <a href="index.html">
+            <img src="images/SolarPadi-logo.png" alt="SolarPadi Logo" class="logo">
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="engineers.html">Find Engineers</a>
+            <a href="financing.html">Financing</a>
+            <a href="quote.html">Get a Quote</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+        <details class="mobile-menu">
+            <summary>☰ Menu</summary>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="engineers.html">Find Engineers</a>
+                <a href="financing.html">Financing</a>
+                <a href="quote.html">Get a Quote</a>
+                <a href="about.html">About Us</a>
+            </nav>
+        </details>
+    </header>
+
+    <main>
+
+        <a href="products.html" class="back-to-products">
+            ← Back to Products
+        </a>
+
+
+        <!-- PRODUCT DETAILS SECTION -->
+
+        <section class="product-details">
+
+            <div class="product-gallery">
+
+                <div class="main-product-image">
+
+                    <!-- MAIN PRODUCT PICTURE -->
+                    <img id="main-product-image"
+                        src="images/solar-panel.jpg.jpg"
+                        alt="Solar Panel">
+
+                    <!-- MAIN PRODUCT VIDEO -->
+                    <video id="main-product-video"
+                        controls
+                        playsinline
+                        preload="metadata"
+                        style="display: none;">
+                        <source id="main-product-video-source" src="" type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+
+                </div>
+
+                <div class="product-thumbnails" id="product-thumbnails">
+                    <img src="images/solar-panel.jpg.jpg" alt="Solar Panel View 1">
+                    <img src="images/solar-panel2.jpg.jpg" alt="Solar Panel View 2">
+                    <img src="images/solar-panel3.jpg.jpg" alt="Solar Panel View 3">
+                    <img src="images/solar-panel4.jpg.jpg" alt="Solar Panel View 4">
+                </div>
+
+            </div>
+
+            <!-- PRODUCT INFORMATION -->
+
+            <div class="product-information">
+
+                <h1 id="product-name">Solar Panel</h1>
+
+                <h2 class="details-price" id="product-price">₦250,000</h2>
+
+                <p class="details-availability" id="product-availability">In Stock</p>
+
+                <p class="details-description" id="product-description">
+                    High-quality solar panels designed to generate reliable
+                    electricity for homes, offices and businesses.
+                </p>
+
+                <div class="product-meta">
+
+                    <p>
+                        <strong>Category:</strong>
+                        <span id="product-category">Solar Panels</span>
+                    </p>
+
+                    <p>
+                        <strong>Condition:</strong>
+                        <span id="product-condition">Brand New</span>
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong>
+                        <span id="product-location">Lagos, Nigeria</span>
+                    </p>
+
+                    <p>
+                        <strong>Availability:</strong>
+                        <span id="product-meta-availability">In Stock</span>
+                    </p>
+
+                </div>
+
+                <div class="seller-enquiry">
+
+                    <h3>Interested in this product?</h3>
+
+                    <p>
+                        SolarPadi will connect you directly with the seller
+                        on WhatsApp to make your enquiry.
+                    </p>
+
+                    <button class="enquiry-button" id="product-enquiry-button">
+                        <span>Connect with Seller on WhatsApp</span>
+                    </button>
+
+                    <small>You will be redirected to WhatsApp.</small>
+
+                </div>
+
+
+                <!-- SELLER INFORMATION -->
+
+                <div class="seller-information">
+
+                    <h3>Seller Information</h3>
+
+                    <div class="seller-profile">
+
+                        <div class="seller-avatar">
+                            <span>SE</span>
+                        </div>
+
+                        <div class="seller-name">
+                            <h4 id="seller-name">Solar Energy Solutions</h4>
+                            <p class="seller-location" id="seller-location">Lagos, Nigeria</p>
+                            <span class="verified-seller" id="seller-status">
+                                ✓ Seller Verified by SolarPadi
+                            </span>
+                        </div>
+
+                    </div>
+
+                        <div class="seller-details">
+
+                            <p><strong>Member Since:</strong> <span id="seller-member-since">2026</span></p>
+
+                            <p><strong>Products Listed:</strong> <span id="seller-products-count">18</span></p>
+
+                            <p><strong>Business Type:</strong> <span id="seller-business-type">Solar Equipment Supplier</span></p>
+
+                        </div>
+
+                        <p class="seller-notice">
+                            SolarPadi helps connect buyers with sellers.
+                            Your product enquiry will be shared with the seller
+                            through our WhatsApp connection.
+                        </p>
+
+                </div>
+
+
+            </div>
+
+
+        <!-- PRODUCT SPECIFICATIONS -->
+
+        <div class="product-specifications">
+
+            <h2>Product Specifications</h2>
+
+            <div class="specification-list" id="specification-list">
+            </div>
+
+        </div>
+
+
+        </section>
+
+        <!-- PRODUCT DESCRIPTION & FEATURES -->
+
+        <section class="product-description-section">
+
+            <h2>Product Description</h2>
+
+            <p id="full-product-description">
+                This solar panel is designed to provide reliable and efficient
+                solar energy for homes, offices and commercial applications.
+                It converts sunlight into electricity to support your daily
+                power needs.
+            </p>
+
+            <h3>Key Features</h3>
+
+            <ul id="product-features"></ul>
+
+        </section>
+
+        <!-- CUSTOMER REVIEWS -->
+
+        <section class="customer-reviews" id="customer-reviews">
+
+            <h2>Customer Reviews</h2>
+
+            <div class="review-summary" id="review-summary"></div>
+
+            <div id="review-list"></div>
+
+        </section>
+
+
+    </main>
+
+    <footer>
+            <h2>SolarPadi</h2>
+
+            <p>Your trusted solar energy marketplace.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="engineers.html">Find Engineers</a>
+                <a href="financing.html">Financing</a>
+                <a href="about.html">About Us</a>
+            </div>
+
+            
+            <details class="footer-contact">
+                <summary>Contact Us</summary>
+
+                <div class="footer-contact-content">
+                    <p><strong>WhatsApp:</strong>
+                        <a href="https://wa.me/2348142085747" target="_blank" rel="noopener noreferrer">
+                            Chat with SolarPadi
+                        </a>
+                    </p>
+
+                    <p><strong>Email:</strong> Coming Soon</p>
+                    <p><strong>Phone:</strong> Coming Soon</p>
+                    <p><strong>Social Media:</strong> Coming Soon</p>
+                    <p><strong>Address:</strong> Ojodu-Akute, Lagos, Nigeria.</p>
+                </div>
+            </details>
+
+
+            <p class="copyright">
+                &copy; 2026 SolarPadi. All rights reserved.
+            </p>
+        </footer>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

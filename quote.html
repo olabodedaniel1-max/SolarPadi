@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Get a Quote | SolarPadi</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="home">
+        <a href="index.html">
+            <img src="images/SolarPadi-logo.png" alt="SolarPadi Logo" class="logo">
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="index.html">Home</a>
+            <a href="products.html">Produts</a>
+            <a href="engineers.html">Find Engineers</a>
+            <a href="financing.html">Financing</a>
+            <a href="quote.html">Get a Quote</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+        <details class="mobile-menu">
+            <summary>☰ Menu</summary>
+            <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Produts</a>
+            <a href="engineers.html">Find Engineers</a>
+            <a href="financing.html">Financing</a>
+            <a href="quote.html">Get a Quote</a>
+            <a href="about.html">About Us</a>
+            </nav>
+        </details>
+        </header>
+
+    <main>
+
+        <section class="power-guide-intro">
+
+            <h1>SolarPadi Power Guide</h1>
+
+            <p>
+                Find the right solar system for your home or business.
+            </p>
+
+            <p>
+                Not sure what size of inverter, battery or solar panels
+                you need? Don't worry. We'll guide you step by step.
+            </p>
+
+            <button onclick="startPowerGuide()">
+                Start Your Solar Assessment
+            </button>   
+            
+
+        </section>
+
+
+        <!-- Power Guide Promotional Slider -->
+
+            <section class="power-guide-advert" id="power-guide-advert">
+
+            <div class="power-guide-slider">
+
+                <div class="power-slide active">
+                    <img src="images/solar-appliances/hisense-1hp-inverter-ac-shop-a-1.jpg" alt="Solar panels">
+                </div>
+
+                <div class="power-slide">
+                    <img src="images/solar-finance1.jpg.jpg" alt="Solar inverter">
+                </div>
+
+                <div class="power-slide">
+                    <img src="images/solar-panel4.jpg.jpg" alt="Solar energy system">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="power-guide-options" id="guide-options">
+
+            <h2>How Would You Like to Begin?</h2>
+
+            <p>
+                Choose the method that works best for you.
+            </p>
+
+            <div class="guide-options-container">
+
+                <div class="guide-option-card">
+
+                    <h3>Select Your Appliances</h3>
+
+                    <p>
+                        Choose the appliances you want to power
+                        and tell us how many you have.
+                    </p>
+
+                    <button onclick="showAppliances()">Choose Appliances</button>
+
+                </div>
+
+                <div class="guide-option-card">
+
+                    <h3>Describe Your Power Needs</h3>
+
+                    <p>
+                        Tell us what you want to power in your own words.
+                        Our AI guide will help you.
+                    </p>
+
+                    <button onclick="showAIChat()">Describe My Needs</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ai-power-guide" id="ai-power-guide">
+            <button type="button" onclick="goBackToOptions()">
+                ← Back to Options
+            </button>
+            <h2>Chat with SolarPadi Power Guide</h2>
+
+            <p>
+                Tell us about the appliances you want to power.
+                You don't need to know anything about solar systems.
+                We'll guide you.
+            </p>
+
+            <div class="ai-chat-box">
+
+                <div class="ai-message">
+                    Hello! Welcome to SolarPadi.
+                    What appliances would you like to power in your home or business?
+                </div>
+
+                <textarea
+                    placeholder="Example: I have one fridge, two fans, a television and six bulbs..."
+                    rows="4">
+                </textarea>
+
+                <button type="button">Send Message</button>
+
+            </div>
+
+        </section>
+
+
+        <section class="appliance-assessment" id="appliance-assessment">
+            <button type="button" onclick="goBackToOptions()">
+                ← Back to Options
+            </button>
+            <h2>Select Your Appliances</h2>
+
+            <p>
+                Select the appliances you want your solar system to power.
+            </p>
+
+            <div class="appliance-container">
+
+                <div class="appliance-item">
+
+                    <label>
+                        <input type="checkbox" name="appliance" value="Television">
+                        Television
+                    </label>
+                    <label class="backup-choice">
+                        <input type="checkbox" class="backup-appliance">
+                        Keep ON during backup
+                    </label>
+
+                    <p>TV, Smart TV or LED TV</p>
+                    <label>Power Rating (Watts)</label>
+                    <input type="number" min="1" class="appliance-watts" placeholder="e.g. 100">                    
+                    <label>Quantity</label>
+                    <input type="number" min="1" value="1" class="appliance-quantity" placeholder="How many?">
+
+                    <label>Hours used daily</label>
+                    <input type="number" min="1" max="24" class="appliance-hours" placeholder="Hours per day">
+
+                </div>
+
+                <div class="appliance-item">
+
+                    <label>
+                        <input type="checkbox" name="appliance" value="Refrigerator">
+                        Refrigerator
+                    </label>
+                    <label class="backup-choice">
+                        <input type="checkbox" class="backup-appliance">
+                        Keep ON during backup
+                    </label>
+
+                    <p>Fridge or Freezer</p>
+                    <label>Power Rating (Watts)</label>
+                    <input type="number" min="1" class="appliance-watts" placeholder="e.g. 150">
+                    <label>Quantity</label>
+                    <input type="number" min="1" value="1" class="appliance-quantity" placeholder="How many?">
+
+                    <label>Hours used daily</label>
+                    <input type="number" min="1" max="24" class="appliance-hours" placeholder="Hours per day">
+
+                </div>
+
+                <div class="appliance-item">
+
+                    <label>
+                        <input type="checkbox" name="appliance" value="Fan">
+                        Fan
+                    </label>
+                    <label class="backup-choice">
+                        <input type="checkbox" class="backup-appliance">
+                        Keep ON during backup
+                    </label>
+
+                    <p>Standing fan or ceiling fan</p>
+                    <label>Power Rating (Watts)</label>
+                    <input type="number" min="1" class="appliance-watts" placeholder="e.g. 75">
+                    <label>Quantity</label>
+                    <input type="number" min="1" value="1" class="appliance-quantity" placeholder="How many?">
+
+                    <label>Hours used daily</label>
+                    <input type="number" min="1" max="24" class="appliance-hours" placeholder="Hours per day">
+
+                </div>
+
+                <div class="appliance-item">
+
+                    <label>
+                        <input type="checkbox" name="appliance" value="Lighting">
+                        Lighting
+                    </label>
+                    <label class="backup-choice">
+                        <input type="checkbox" class="backup-appliance">
+                        Keep ON during backup
+                    </label>
+
+                    <p>Bulbs and LED lights</p>
+                    <label>Power Rating (Watts)</label>
+                    <input type="number" min="1" class="appliance-watts" placeholder="e.g. 10">
+                    <label>Quantity</label>
+                    <input type="number" min="1" value="1" class="appliance-quantity" placeholder="How many?">
+
+                    <label>Hours used daily</label>
+                    <input type="number" min="1" max="24" class="appliance-hours" placeholder="Hours per day">
+
+                </div>
+
+                <div class="appliance-item">
+
+                    <label>
+                        <input type="checkbox" name="appliance" value="Air Conditioner">
+                        Air Conditioner
+                    </label>
+                    <label class="backup-choice">
+                        <input type="checkbox" class="backup-appliance">
+                        Keep ON during backup
+                    </label>
+
+                    <p>Window or split AC</p>
+                    <label>Power Rating (Watts)</label>
+                    <input type="number" min="1" class="appliance-watts" placeholder="e.g. 1200">
+                    <label>Quantity</label>
+                    <input type="number" min="1" value="1" class="appliance-quantity" placeholder="How many?">
+
+                    <label>Hours used daily</label>
+                    <input type="number" min="1" max="24" class="appliance-hours" placeholder="Hours per day">
+
+                </div>
+
+                <div class="appliance-item">
+
+                    <label>
+                        <input type="checkbox" name="appliance" value="Water Pump">
+                        Water Pump
+                    </label>
+                    <label class="backup-choice">
+                        <input type="checkbox" class="backup-appliance">
+                        Keep ON during backup
+                    </label>
+
+                    <p>Electric water pumping machine</p>
+
+                    <label>Power Rating (Watts)</label>
+                    <input type="number" min="1" class="appliance-watts" placeholder="e.g. 750">
+                    <label>Quantity</label>
+                    <input type="number" min="1" value="1" class="appliance-quantity" placeholder="How many?">
+
+                    <label>Hours used daily</label>
+                    <input type="number" min="1" max="24" class="appliance-hours" placeholder="Hours per day">
+
+                </div>
+                
+                <div class="appliance-item">
+
+                    <label>
+                        <input type="checkbox" name="appliance" value="Other">
+                        Other Appliances
+                    </label>
+                    <label class="backup-choice">
+                        <input type="checkbox" class="backup-appliance">
+                        Keep ON during backup
+                    </label>
+
+                    <p>Any appliance not listed above</p>
+
+                    <label>Appliance Name</label>
+                    <input type="text" class="appliance-name" placeholder="e.g. Washing Machine">
+
+                    <label>Power Rating (Watts)</label>
+                    <input type="number" min="1" class="appliance-watts" placeholder="e.g. 500">
+                    <label>Quantity</label>
+                    <input type="number" min="1" value="1" class="appliance-quantity">
+                    <label>Hours used daily</label>
+                    <input type="number" min="1" max="24" class="appliance-hours" placeholder="Hours per day">
+
+                </div>
+
+            </div>
+
+            <div class="backup-duration">
+
+                <h3>How Long Do You Need Backup Power?</h3>
+
+                <p>Choose how long you want your solar system to supply electricity.</p>
+
+                <label>
+                    <input type="radio" name="backup-duration" value="6">
+                    6 Hours
+                </label>
+
+                <label>
+                    <input type="radio" name="backup-duration" value="12">
+                    12 Hours
+                </label>
+
+                <label>
+                    <input type="radio" name="backup-duration" value="24">
+                    24 Hours
+                </label>
+
+                <label>
+                    <input type="radio" name="backup-duration" value="24">
+                    Almost all day and night
+                </label>
+
+            </div>
+
+            <div class="battery-type">
+
+                <h3>Which Battery Type Do You Prefer?</h3>
+
+                <label>
+                    <input type="radio" name="battery-type" value="lithium">
+                    Lithium Battery
+                </label>
+
+                <label>
+                    <input type="radio" name="battery-type" value="lead-acid">
+                    Tubular / Lead-Acid Battery
+                </label>
+
+            </div>
+
+            <div class="usage-period">
+
+                <h3>When Do You Use Most of Your Electricity?</h3>
+
+                <label>
+                    <input type="radio" name="usage-period" value="Daytime">
+                    Mostly during the day
+                </label>
+
+                <label>
+                    <input type="radio" name="usage-period" value="Night">
+                    Mostly at night
+                </label>
+
+                <label>
+                    <input type="radio" name="usage-period" value="Both">
+                    Both day and night
+                </label>
+
+            </div>
+
+            <div class="customer-location">
+
+                <h3>Where Will the Solar System Be Installed?</h3>
+
+                <label>State</label>
+                <input type="text" name="state" placeholder="e.g. Lagos">
+
+                <label>City or Area</label>
+                <input type="text" name="city" placeholder="e.g. Ikeja">
+
+                <label>Property Type</label>
+
+                <select name="property-type">
+
+                    <option value="">Select property type</option>
+                    <option value="Residential">Residential Home</option>
+                    <option value="Office">Office</option>
+                    <option value="Shop">Shop</option>
+                    <option value="Business">Other Business</option>
+
+                </select>
+
+            </div>
+
+            <div class="assessment-submit">
+
+                <button type="button" onclick="calculateSolarNeeds()">
+                    Get My Solar Recommendation
+                </button>
+
+            </div>
+
+            <!-- Solar Assessment Results -->
+
+            <div class="solar-results" id="solar-results" style="display: none;">
+
+                <h2>Your Solar Assessment Results</h2>
+
+                <div id="solar-results-content"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+<footer>
+            <h2>SolarPadi</h2>
+
+            <p>Your trusted solar energy marketplace.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="engineers.html">Find Engineers</a>
+                <a href="financing.html">Financing</a>
+                <a href="about.html">About Us</a>
+            </div>
+
+            
+            <details class="footer-contact">
+                <summary>Contact Us</summary>
+
+                <div class="footer-contact-content">
+                    <p><strong>WhatsApp:</strong>
+                        <a href="https://wa.me/2348142085747" target="_blank" rel="noopener noreferrer">
+                            Chat with SolarPadi
+                        </a>
+                    </p>
+
+                    <p><strong>Email:</strong> Coming Soon</p>
+                    <p><strong>Phone:</strong> Coming Soon</p>
+                    <p><strong>Social Media:</strong> Coming Soon</p>
+                    <p><strong>Address:</strong> Ojodu-Akute, Lagos, Nigeria.</p>
+                </div>
+            </details>
+
+
+            <p class="copyright">
+                &copy; 2026 SolarPadi. All rights reserved.
+            </p>
+        </footer>
+
+    
+    <script src="quote.js"></script>
+
+    </body>
+</html>
