@@ -196,7 +196,7 @@ productAvailability.className = "availability " +
 
                 enquiryButton.addEventListener("click", function() {
 
-                    const productLink = window.location.href;
+                    const productLink = "https://solarpadi-backend.onrender.com/share/" + encodeURIComponent(selectedProduct.id);
 
                     const message = "Hello SolarPadi, I am interested in this product: " +
                         selectedProduct.name +
